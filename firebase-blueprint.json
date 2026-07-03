@@ -1,0 +1,45 @@
+{
+  "collections": {
+    "classrooms": {
+      "schema": {
+        "id": "string",
+        "name": "string",
+        "level": "string",
+        "studentCount": "number"
+      }
+    },
+    "students": {
+      "schema": {
+        "id": "string",
+        "classroomId": "string",
+        "rollNo": "string",
+        "prefix": "string",
+        "firstName": "string",
+        "lastName": "string"
+      }
+    },
+    "dailyRecords": {
+      "schema": {
+        "id": "string",
+        "classroomId": "string",
+        "date": "string",
+        "status": "string",
+        "totalStudents": "number",
+        "presentCount": "number",
+        "totalSavings": "number",
+        "records": "object",
+        "updatedAt": "string"
+      }
+    },
+    "teachers": {
+      "schema": {
+        "uid": "string",
+        "email": "string",
+        "displayName": "string",
+        "role": "string",
+        "schoolName": "string",
+        "approved": "boolean"
+      }
+    }
+  }
+}

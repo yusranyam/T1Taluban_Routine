@@ -1,0 +1,6 @@
+{
+  "name": "T1Taluban Routine",
+  "description": "ระบบบันทึกกิจวัตรประจำวันและประวัติการบันทึกของนักเรียน โรงเรียนเทศบาล ๑ บ้านตะลุบัน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
